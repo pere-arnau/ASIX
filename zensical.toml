@@ -9,13 +9,13 @@ docs_dir = "web"
 site_dir = "site"
 use_directory_urls = true
 
-extra_css = ["assets/stylesheets/extra.css"]
+extra_css = ["assets/stylesheets/tipografia.css", "assets/stylesheets/extra.css"]
 
 nav = [ { "Inici" = "index.md" } ]
 
 [project.theme]
 language = "ca"
-# Sense tipografies de Google Fonts: es fan servir les fonts del sistema.
+# Merriweather i Montserrat se serveixen des del mateix lloc (tipografia.css), no des de Google Fonts.
 font = false
 custom_dir = "overrides"
 features = [
