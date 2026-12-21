@@ -4,14 +4,40 @@ site_name = "C038 · PR1"
 site_description = "C038 Hacking ètic i ciberseguretat · Projecte 1 (PR1) · CFGS ASIX"
 site_author = "Professorat del CFGS ASIX"
 site_url = "https://pere-arnau.github.io/ASIX/c038-pr1/"
-copyright = "Material docent · CFGS ASIX · En preparació"
-docs_dir = "web"
+copyright = "Material docent de C038 · CFGS ASIX · En preparació"
+docs_dir = "docs"
 site_dir = "site"
 use_directory_urls = true
 
+extra_javascript = ["assets/javascripts/vendor/mermaid-12.4.1.min.js"]
 extra_css = ["assets/stylesheets/extra.css"]
 
-nav = [ { "Inici" = "index.md" } ]
+# --- NAV (la genera scripts/prepara_web.py; no l'editis a mà) ---
+nav = [
+  { "Inici" = "index.md" },
+  { "PR1 · Projecte 1" = [
+    "PR1/index.md",
+    { "RA2 · Anàlisi de la seguretat" = [
+      "PR1/RA2/index.md",
+      { "Resum" = "PR1/RA2/resum.md" },
+      "PR1/RA2/00-context.md",
+      "PR1/RA2/01-hacking-etic.md",
+      "PR1/RA2/02-codi-penal.md",
+      "PR1/RA2/03-proteccio-dades.md",
+      "PR1/RA2/04-lssi-ce.md",
+      "PR1/RA2/05-riscos-i-limits-dades.md",
+      "PR1/RA2/06-protocols-i-auditories.md",
+      "PR1/RA2/07-recollida-informacio.md",
+      "PR1/RA2/07a-eina-nmap.md",
+      "PR1/RA2/08-analisi-vulnerabilitats.md",
+      "PR1/RA2/09-explotacio.md",
+      "PR1/RA2/10-informe.md",
+      "PR1/RA2/11-activitats-opcionals.md",
+      "PR1/RA2/12-bibliografia.md",
+    ] },
+  ] },
+]
+# --- FI NAV ---
 
 [project.theme]
 language = "ca"
