@@ -1,0 +1,5 @@
+# Una branca per botó de la portada. Cada branca és una web Zensical completa
+# i es publica a https://pere-arnau.github.io/ASIX/<branca>/
+# Per afegir un projecte: crea la branca, afegeix-la aquí i activa el botó a web/index.md.
+m6-pr1
+c038-pr1
