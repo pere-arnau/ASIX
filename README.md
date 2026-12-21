@@ -18,11 +18,15 @@ Portada de la web https://pere-arnau.github.io/ASIX/ amb les assignatures del CF
 - El flux `pages.yml` de `main` construeix la portada i cada branca a la seva subcarpeta, i ho publica tot junt.
 - Cada branca té el flux `avisa-portada.yml`: quan canvia, comprova que compila i demana a `main` que torni a publicar.
 
-## Afegir un projecte nou (per exemple, M06 PR2)
+## Flux del PR2 de M06
 
-1. Crea la branca `m6-pr2` a partir de `m6-pr1` i deixa-hi només el contingut del PR2. Canvia `site_name`, `site_url` i la branca de `avisa-portada.yml`.
-2. Afegeix `m6-pr2` a `branques.txt`.
-3. A `web/index.md`, canvia el botó PR2 deshabilitat per un enllaç a `m6-pr2/`.
+1. **Mentre es prepara:** els apunts del PR2 es fan on sempre, a la carpeta `PR2/` del repositori M06-AdministracioSO-apunts. A la portada, el botó PR2 de M06 surt deshabilitat.
+2. **Quan és llest per a l'alumnat:** crea la branca `m6-pr2` a partir de `m6-pr1` i deixa-hi només el contingut del PR2. Canvia `site_name`, `site_url` i la branca de `avisa-portada.yml`. No cal tocar res més: `m6-pr2` ja és a `branques.txt` i el botó s'activa sol en la publicació següent (a partir del 18 de gener de 2027; si la branca es crea abans, s'obre aquell dia).
+3. **A partir d'aquí:** cada canvi a `PR2/` de M06-AdministracioSO-apunts s'ha de copiar també a la branca `m6-pr2`. Cada push a `m6-pr2` torna a publicar la web sola.
+
+El C038 PR2 funciona igual amb la branca `c038-pr2`.
+
+Per a un projecte sense data d'obertura: afegeix la branca a `branques.txt` i, a `web/index.md`, canvia el botó deshabilitat per un enllaç a `<branca>/`.
 
 ## Botons amb data d'obertura
 
