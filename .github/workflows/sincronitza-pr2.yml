@@ -1,0 +1,33 @@
+# Crea i manté al dia les branques de PR2 (m6-pr2, c038-pr2) a partir de la carpeta PR2/
+# dels repositoris d'apunts (vegeu pr2.txt). Abans del dia d'obertura de cada botó no fa res.
+# Quan hi ha canvis, els puja a la branca i torna a publicar la web.
+name: Sincronitza els apunts del PR2
+
+on:
+  schedule:
+    - cron: "1 23 17 1 *"   # 18 de gener a les 00:01 (hora de Barcelona): crea les branques
+    - cron: "35 * * * *"    # cada hora: copia els canvis de PR2/
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sincronitza-pr2
+  cancel-in-progress: false
+
+jobs:
+  sincronitza:
+    name: Copia PR2/ a les branques
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Sincronitza
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/sincronitza_pr2.sh
