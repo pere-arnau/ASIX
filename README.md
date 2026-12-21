@@ -16,6 +16,7 @@ Portada de la web https://pere-arnau.github.io/ASIX/ amb les assignatures del CF
 - `main` només té la portada (`web/index.md`), els estils i el flux de publicació.
 - `branques.txt` diu quines branques es publiquen.
 - El flux `pages.yml` de `main` construeix la portada i cada branca a la seva subcarpeta, i ho publica tot junt.
+- La tipografia (Merriweather als títols i Montserrat al text) és a `web/assets/fonts/` i `web/assets/stylesheets/tipografia.css` de `main`, i `construeix_tot.sh` l'aplica a totes les branques. Per canviar-la n'hi ha prou de tocar `main`.
 - Cada branca té el flux `avisa-portada.yml`: quan canvia, comprova que compila i demana a `main` que torni a publicar.
 
 ## Flux del PR2 (M06 i C038): automàtic
