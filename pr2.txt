@@ -1,0 +1,5 @@
+# Branques de PR2 que es creen i s'actualitzen soles a partir dels apunts (flux sincronitza-pr2.yml).
+# La data d'obertura és la del botó a web/index.md (data-obre): abans d'aquell dia no es fa res.
+# branca   branca-del-PR1   repositori-d'apunts                       nom de l'assignatura
+m6-pr2     m6-pr1           pere-arnau/M06-AdministracioSO-apunts     M06 · Administració de sistemes operatius
+c038-pr2   c038-pr1         pere-arnau/C038-hackingEthic-apunts       C038 · Hacking ètic i ciberseguretat

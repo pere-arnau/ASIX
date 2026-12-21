@@ -14,4 +14,5 @@ grep -Ev '^\s*(#|$)' branques.txt | while read -r b; do
     python -m zensical build --clean )
   rm -rf "site/$b"; cp -r "$dir/site" "site/$b"
 done
+python scripts/activa_botons.py site
 python scripts/comprova_externs.py site

@@ -11,6 +11,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "17 6 * * 1"   # auditoria setmanal (dilluns)
+    - cron: "5 23 17 1 *"  # 18 de gener a les 00:05 (hora de Barcelona): obre els botons PR2
 
 permissions: {}
 

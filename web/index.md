@@ -27,9 +27,9 @@ Com s'administra un sistema operatiu en xarxa: servei de directori, processos i 
     <strong>PR1</strong>
     <span>Projecte 1 · RA1, RA2, RA3, RA4 i RA6</span>
   </a>
-  <span class="boto-projecte deshabilitat" aria-disabled="true" title="Encara no disponible">
+  <span class="boto-projecte deshabilitat" aria-disabled="true" title="Disponible a partir del 18 de gener de 2027" data-branca="m6-pr2" data-obre="2027-01-18" data-etiqueta="Projecte 2">
     <strong>PR2</strong>
-    <span>Properament</span>
+    <span>A partir del 18 de gener</span>
   </span>
 </div>
 
@@ -46,9 +46,9 @@ Eines de monitorització i tècniques de hacking ètic per detectar vulnerabilit
     <strong>PR1</strong>
     <span>Projecte 1</span>
   </a>
-  <span class="boto-projecte deshabilitat" aria-disabled="true" title="Encara no disponible">
+  <span class="boto-projecte deshabilitat" aria-disabled="true" title="Disponible a partir del 18 de gener de 2027" data-branca="c038-pr2" data-obre="2027-01-18" data-etiqueta="Projecte 2">
     <strong>PR2</strong>
-    <span>Properament</span>
+    <span>A partir del 18 de gener</span>
   </span>
 </div>
 
