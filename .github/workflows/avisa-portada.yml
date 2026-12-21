@@ -34,6 +34,7 @@ jobs:
         run: python -m pip_audit --strict --require-hashes --disable-pip -r requirements.txt
       - name: Construeix
         run: |
+          python scripts/prepara_web.py
           python -m zensical build --clean
           python scripts/comprova_externs.py site
 
