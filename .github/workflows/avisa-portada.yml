@@ -1,0 +1,52 @@
+# Aquesta branca no es publica sola: la web ASIX es construeix des de main,
+# que agafa la portada i totes les branques de projecte (vegeu branques.txt a main).
+# Quan aquesta branca canvia, comprova que compila i demana a main que torni a publicar.
+name: Comprova i republica
+
+on:
+  push:
+    branches: [c038-pr1]
+  pull_request:
+    branches: [c038-pr1]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  comprova:
+    name: Comprova que compila
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Instal·la les dependències (amb hashos)
+        run: |
+          python -m pip install --require-hashes --no-deps -r requirements.txt
+          python -m pip install --require-hashes --no-deps -r requirements-audit.txt
+      - name: Audita les dependències
+        run: python -m pip_audit --strict --require-hashes --disable-pip -r requirements.txt
+      - name: Construeix
+        run: |
+          python -m zensical build --clean
+          python scripts/comprova_externs.py site
+
+  republica:
+    name: Demana a main que publiqui
+    needs: comprova
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Llança la publicació de main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
