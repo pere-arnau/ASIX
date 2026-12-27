@@ -50,6 +50,14 @@ Aquí ja et connectes als sistemes. És més precís, però queda registrat als 
 
 **Scripts NSE.** Les opcions `-sC` o `--script` executen petits programes que obtenen més detalls o fan comprovacions concretes.
 
+**Estat dels ports.** Nmap en mostra sobretot tres:
+
+- **open:** hi ha un servei escoltant.
+- **closed:** la màquina respon, però no hi ha cap servei.
+- **filtered:** no se sap, normalment perquè un tallafoc no deixa passar la prova.
+
+Un port obert no és una vulnerabilitat per si sol. Cal mirar quin servei hi ha, quina versió és i si realment és necessari.
+
 ## Enumeració
 
 Un cop saps que hi ha un servei, l'enumeració n'extreu tot el que pugui: usuaris i carpetes compartides d'SMB (amb `enum4linux-ng` o `netexec`), registres DNS, comunitats SNMP o directoris d'una web.
@@ -57,6 +65,19 @@ Un cop saps que hi ha un servei, l'enumeració n'extreu tot el que pugui: usuari
 ## Fer-ho amb discreció
 
 Un escaneig massa agressiu pot saturar un servei fràgil, com un DHCP o un dispositiu IoT, o activar els sistemes de detecció. Un bon auditor limita l'abast, ajusta la velocitat (les plantilles van de `-T0`, la més lenta, a `-T5`, la més ràpida) i no repeteix escanejos complets sense motiu.
+
+## Documentar el que has trobat
+
+Les sortides de les eines no són encara documentació. Converteix-les en dues coses:
+
+1. Un **mapa de la xarxa** amb el nom, la IP i la funció de cada màquina.
+2. Una **taula de serveis** per màquina.
+
+| Màquina | Port | Servei | Versió | És necessari? | Fitxer de sortida |
+|---|---|---|---|---|---|
+| US1 | 53/TCP i UDP | DNS | La que indiqui `-sV` | Sí | `pr1_tcp.nmap` |
+
+Compara la taula amb l'esquema del projecte. Si surt una màquina o un servei que no hi és, o en falta algun, explica per què.
 
 ## Al PR1
 

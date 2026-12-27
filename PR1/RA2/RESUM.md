@@ -21,11 +21,11 @@ Totes les màquines del PR1 són objectiu: US1–US4, WS1 i WC1, i s'audita des 
 | [2.2.2 Protecció de dades](03-proteccio-dades.md) | Principis del RGPD, LOPDGDD, encarregat del tractament, bretxes en 72 h, dades sensibles |
 | [2.2.3 LSSI-CE](04-lssi-ce.md) | Àmbit, avís legal, galetes, comunicacions comercials, responsabilitat i sancions |
 | [2.3 Riscos i límits de les dades](05-riscos-i-limits-dades.md) | Contracte, autorització i RoE; risc del tractament; situacions límit |
-| [2.4 Protocols i auditories](06-protocols-i-auditories.md) | Protocols insegurs i les seves alternatives; com es comproven; ISO 27001, ENS, CIS, NIST SP 800-115 |
-| [2.5 Recollida d'informació](07-recollida-informacio.md) | OSINT (passiu) i escaneig (actiu); tipus d'escaneig de Nmap; enumeració; discreció |
-| [2.6 Anàlisi de vulnerabilitats](08-analisi-vulnerabilitats.md) | CVE, CWE, NVD, CVSS 4.0, KEV i EPSS; Nessus i OpenVAS; falsos positius |
+| [2.4 Protocols i auditories](06-protocols-i-auditories.md) | Protocols insegurs i les seves alternatives; com es comproven; ISO 27001, ENS, CIS, NIST SP 800-115; ISO 27701, NIST SP 800-53, COBIT i ITIL; seguretat física i lògica, activa i passiva |
+| [2.5 Recollida d'informació](07-recollida-informacio.md) | OSINT (passiu) i escaneig (actiu); tipus d'escaneig de Nmap; estat dels ports; enumeració; discreció; mapa i taula de serveis |
+| [2.6 Anàlisi de vulnerabilitats](08-analisi-vulnerabilitats.md) | CVE, CWE, NVD, CVSS 4.0, KEV i EPSS; Nessus i OpenVAS; falsos positius; troballes sense CVE |
 | [2.7 Explotació](09-explotacio.md) | Exploit, payload, escalada de privilegis, PoC controlada; parelles atac → mitigació |
-| [2.8 Informe](10-informe.md) | Resum executiu i informe tècnic; fitxes de troballes; pla de remediació |
+| [2.8 Informe](10-informe.md) | Resum executiu i informe tècnic; fitxes de troballes; pla de remediació; proves que es poden repetir |
 
 ## Per aprofundir
 

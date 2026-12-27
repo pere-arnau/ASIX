@@ -132,6 +132,10 @@ Un **fals positiu** és una vulnerabilitat que l'escàner diu que hi és, però 
 
 Per això **cada troballa s'ha de verificar** abans d'acceptar-la com a vàlida: comprovar el paquet instal·lat (`apt changelog openssh-server`, el web d'Ubuntu Security), provar-ho a mà o mirar la configuració. Per contra, un **fals negatiu** és una vulnerabilitat real que l'escàner no detecta.
 
+### Quan no hi ha CVE
+
+Un CVE identifica una fallada concreta d'un producte. Una **mala configuració**, com una transferència de zona oberta o una contrasenya feble, normalment no en té. No n'inventis cap: descriu el problema, posa-hi l'evidència i valora'n el risc.
+
 ```mermaid
 flowchart LR
     A[Escaneig<br/>Nessus / OpenVAS / NSE] --> B[Llista de troballes]

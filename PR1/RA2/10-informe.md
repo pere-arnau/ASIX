@@ -42,6 +42,16 @@ Cada troballa es descriu sempre amb els mateixos camps. Un exemple:
 | Recomanació | `allow-transfer { none; };` o només als servidors secundaris, amb TSIG. |
 | Estat | Pendent / Mitigada (retest) |
 
+## Que es pugui repetir
+
+Un altre auditor ha de poder fer la mateixa prova i arribar al mateix resultat. Per a cada prova, apunta:
+
+- l'**eina i la versió**,
+- la **màquina** des d'on es fa i la que s'analitza,
+- l'**ordre exacta**,
+- la **data i l'hora**,
+- el **fitxer** on has desat la sortida.
+
 ## Bones pràctiques
 
 - Escriu de manera **objectiva i verificable**: cada afirmació amb la seva evidència.
