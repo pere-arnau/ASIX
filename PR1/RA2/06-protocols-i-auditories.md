@@ -17,6 +17,24 @@ Per no inventar-se els criteris, els auditors es basen en estàndards reconeguts
 - **CIS Benchmarks.** Són guies de configuració segura per a cada sistema i servei concret (Ubuntu, Windows Server, Apache...).
 - **NIST SP 800-115.** És una guia de com fer proves tècniques de seguretat.
 
+Altres marcs que has de conèixer pel nom i per la funció:
+
+| Marc | De què s'ocupa |
+|---|---|
+| **ISO/IEC 27701** | Gestió de la privacitat: com tractar bé les dades personals |
+| **NIST SP 800-53** | Catàleg de controls de seguretat i privacitat |
+| **COBIT** | Govern de la informàtica: que serveixi els objectius de l'empresa i estigui controlada |
+| **ITIL** | Gestió dels serveis informàtics: incidències, canvis i suport |
+
+## Tipus de mesures de seguretat
+
+Una mesura es pot classificar de dues maneres alhora: segons **què protegeix** i segons **quan actua**.
+
+| | Activa (evita o detecta el problema) | Passiva (redueix el dany quan ja ha passat) |
+|---|---|---|
+| **Física** (locals i equips) | Control d'accés a la sala, càmeres | SAI, extintors |
+| **Lògica** (programes i dades) | Contrasenyes, tallafocs, xifratge | Còpies de seguretat |
+
 ## Què fa que un protocol sigui segur
 
 Un protocol de comunicació és segur quan garanteix tres coses:

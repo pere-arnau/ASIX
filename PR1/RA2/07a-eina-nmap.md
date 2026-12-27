@@ -215,19 +215,6 @@ sudo nmap --script ipidseq -p 445 192.168.62.90
 
 Si la sortida diu **`Incremental!`**, el zombie serveix. Si diu `All zeros`, `Randomized` o similar, busca'n un altre.
 
-#### Com muntar un zombie a classe (Windows 7)
-
-Com que les màquines modernes no serveixen, **per fer la demo en directe caldrà afegir a la xarxa una màquina adient**. Un **Windows 7** compleix les dues condicions: la seva pila de xarxa fa servir IPID incremental global i, amb una instal·lació neta i sense activitat, genera molt poc trànsit.
-
-Passos per preparar-lo:
-
-1. **Crea una màquina virtual** amb Windows 7 (per exemple a VirtualBox), amb l'adaptador de xarxa en mode **Host-Only**, la mateixa que la resta del PR1 (192.168.62.0/24). Assigna-li una IP lliure, per exemple **192.168.62.90**.
-2. **Desactiva el tallafocs de Windows** (Panell de control → Sistema i seguretat → Tallafocs de Windows → Activa o desactiva). Amb el tallafocs actiu, el zombie no respon i la tècnica falla.
-3. **Deixa'l ociós:** sense navegador obert ni actualitzacions en marxa, perquè l'IPID no pugi sol. Convé desconnectar-lo d'Internet (és el que ja fa el mode Host-Only).
-4. **Obre un port que respongui amb RST**, com el 445 (SMB). Windows 7 el sol tenir disponible; si no, en val qualsevol port tancat que respongui.
-
-> ⚠️ **Seguretat:** Windows 7 no té suport i és insegur. Posa'l **només a la Host-Only, aïllat i sense sortida a Internet**, i apaga'l quan acabis la demo. No s'ha de mantenir en funcionament fora de la demostració.
-
 #### L'escaneig
 
 Un cop tens el zombie (192.168.62.90) comprovat, escaneja l'objectiu del PR1 (per exemple US4, 192.168.62.134):
@@ -239,8 +226,6 @@ sudo nmap -Pn -sI 192.168.62.90:445 -p 22,80,445 192.168.62.134
 - `-sI 192.168.62.90:445` indica el zombie i el port que s'hi sondeja.
 - `-Pn` evita que Nmap faci ping a l'objectiu amb la teva IP real (trencaria l'anonimat).
 - A la sortida, els ports que surtin `open` s'han deduït **mirant l'IPID del zombie**, sense que l'objectiu hagi vist mai la IP de l'atacant.
-
-Per demostrar l'anonimat a classe, pots capturar amb Wireshark **a l'objectiu**: només hi apareix la IP del zombie, mai la de UD1.
 
 ## Detecció de serveis i sistema operatiu
 

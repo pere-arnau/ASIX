@@ -24,6 +24,10 @@ Fonts per ampliar cada concepte (consultades el 9/12/2026).
 
 - NIST. SP 800-115, Technical Guide to Information Security Testing and Assessment. [https://csrc.nist.gov/pubs/sp/800/115/final](https://csrc.nist.gov/pubs/sp/800/115/final)
 
+- NIST. SP 800-53 Rev. 5, Security and Privacy Controls. [https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+
+- ISACA. COBIT. [https://www.isaca.org/resources/cobit](https://www.isaca.org/resources/cobit)
+
 - FIRST. Common Vulnerability Scoring System v4.0 Specification. [https://www.first.org/cvss/v4.0/specification-document](https://www.first.org/cvss/v4.0/specification-document)
 
 - MITRE. CVE Program. [https://www.cve.org](https://www.cve.org)
